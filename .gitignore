@@ -1,6 +1,13 @@
-#datasets
+# Datasets
 dataset_split/
 Mozabique Dataset/
+*.npz
+npz_output.txt
 
-#models
-.pth
+# Models and Checkpoints
+checkpoints/
+*.pth
+
+# Python junk
+__pycache__/
+*.pyc
