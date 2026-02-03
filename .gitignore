@@ -1,0 +1,6 @@
+#datasets
+dataset_split/
+Mozabique Dataset/
+
+#models
+.pth
